@@ -25,7 +25,7 @@ h1 {
 }
 
 button {
-    background-color: blue;
+    background-color: #ffaddd;
     color: white;
     border: none;
     padding: 12px 24px;
@@ -37,5 +37,5 @@ button {
 }
 
 button.hover {
-    background-color: blue;
+    background-color: #fd7fc8;
 }
